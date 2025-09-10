@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import { Menu, X, ChevronRight } from 'lucide-react';
 import Logo from './Logo';
 
@@ -39,9 +40,9 @@ const Navbar = () => {
             <a href="#testimonials" className="text-sm font-medium text-gray-200 hover:text-qc-blue transition-colors">
               Testimonials
             </a>
-            <a href="/onboarding" className="text-sm font-medium text-gray-200 hover:text-qc-blue transition-colors">
+            <Link to="/onboarding" className="text-sm font-medium text-gray-200 hover:text-qc-blue transition-colors">
               Get Started
-            </a>
+            </Link>
             <a 
               href="#contact" 
               className="btn-primary flex items-center text-sm px-4 py-2"
@@ -65,46 +66,22 @@ const Navbar = () => {
       {isOpen && (
         <div className="md:hidden bg-qc-dark-800/95 backdrop-blur-md">
           <div className="container py-4 space-y-3">
-            <a 
-              href="#features" 
-              className="block text-lg font-medium text-white hover:text-qc-blue"
-              onClick={() => setIsOpen(false)}
-            >
+            <a href="#features" className="block text-lg font-medium text-white hover:text-qc-blue" onClick={() => setIsOpen(false)}>
               Features
             </a>
-            <a 
-              href="#security" 
-              className="block text-lg font-medium text-white hover:text-qc-blue"
-              onClick={() => setIsOpen(false)}
-            >
+            <a href="#security" className="block text-lg font-medium text-white hover:text-qc-blue" onClick={() => setIsOpen(false)}>
               Security
             </a>
-            <a 
-              href="#solutions" 
-              className="block text-lg font-medium text-white hover:text-qc-blue"
-              onClick={() => setIsOpen(false)}
-            >
+            <a href="#solutions" className="block text-lg font-medium text-white hover:text-qc-blue" onClick={() => setIsOpen(false)}>
               Solutions
             </a>
-            <a 
-              href="#testimonials" 
-              className="block text-lg font-medium text-white hover:text-qc-blue"
-              onClick={() => setIsOpen(false)}
-            >
+            <a href="#testimonials" className="block text-lg font-medium text-white hover:text-qc-blue" onClick={() => setIsOpen(false)}>
               Testimonials
             </a>
-            <a 
-              href="/onboarding" 
-              className="block text-lg font-medium text-white hover:text-qc-blue"
-              onClick={() => setIsOpen(false)}
-            >
+            <Link to="/onboarding" className="block text-lg font-medium text-white hover:text-qc-blue" onClick={() => setIsOpen(false)}>
               Get Started
-            </a>
-            <a 
-              href="#contact" 
-              className="btn-primary inline-flex items-center"
-              onClick={() => setIsOpen(false)}
-            >
+            </Link>
+            <a href="#contact" className="btn-primary inline-flex items-center" onClick={() => setIsOpen(false)}>
               Book a Demo
               <ChevronRight className="ml-1 h-4 w-4" />
             </a>
